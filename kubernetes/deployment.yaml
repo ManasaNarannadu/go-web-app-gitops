@@ -13,7 +13,7 @@ spec:
     spec:
       containers:
       - name: go-web-app
-        image: manasanarannadu/go-web-app:fef3021a9badf9b6d49ffd8dab4cb94bdcfcfd16
+        image: manasanarannadu/go-web-app:3aff6e6180f7bca9d42af578e948ff52c973d676
         imagePullPolicy: IfNotPresent
         resources:
           limits:
